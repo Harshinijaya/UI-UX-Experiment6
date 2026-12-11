@@ -1,5 +1,6 @@
 # UI-UX-Experiment6
-
+Name:Harshini J
+Register Number:212225040120
 ## Aim:
 To generate UX design ideas, create user stories and contextual scenarios, design a user flow, and organize information using information architecture technique
 ## Algorithm:
